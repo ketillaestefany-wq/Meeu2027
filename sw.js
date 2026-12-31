@@ -1,5 +1,5 @@
 // A cada atualização do aplicativo, mude o número da versão.
-const V = 'meu2027-1.0.0';
+const V = 'meu2027-1.1.0';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon.png'];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(V).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
